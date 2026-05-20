@@ -1,0 +1,34 @@
+# Sub-repositories / project directories (if cloned inside workspace root)
+# Add your projects here to ignore them from the workspace git, e.g.:
+# core/
+# mobile-app/
+
+# IntelliJ IDEA
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+
+# MCP Configuration (may contain sensitive data)
+mcp-config.json
+mcp-config.local.json
+
+# Local configuration files
+*.local.yaml
+*.local.json
+
+# Artifacts - only private artifacts are ignored
+artifacts/private/
+
+# Claude Code local files (personal, not shared)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Dependencies
+node_modules/

@@ -1,0 +1,33 @@
+# Exclude build and generated directories
+**/build/
+**/.gradle/
+**/target/
+**/out/
+**/node_modules/
+**/.idea/
+**/.vscode/
+
+# Exclude large binary files
+**/*.jar
+**/*.war
+**/*.ear
+**/*.zip
+**/*.tar.gz
+**/*.tar
+**/*.gz
+
+# Exclude logs
+**/*.log
+**/logs/
+
+# Exclude temporary files
+**/*.tmp
+**/*.temp
+**/*.swp
+**/*.swo
+**/*~
+
+# Include workspace configuration and documentation
+!README.md
+!CLAUDE.md
+!AGENTS.md
